@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenRound — Free Local AI Coding &amp; Live Voice Interview Simulator</title>
+  <meta name="description" content="Copy-paste one command on Mac or Windows to practice realistic 2-round AI coding and spoken code-defense interviews locally at $0 API cost.">
+  <meta property="og:title" content="OpenRound — Free Local AI Coding &amp; Live Voice Interview Simulator">
+  <meta property="og:description" content="No GitHub knowledge needed. Paste one command in Mac Terminal or Windows PowerShell to launch a live voice &amp; webcam AI technical interviewer at $0 cost.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dhananjaysarathe.github.io/openround-web/assets/studio-room.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="OpenRound Home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>OpenRound</span>
+        <span class="brand-tag">$0 Free · Local-First</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Page sections">
+        <a class="nav-link" href="#quick-start">60-Second Start</a>
+        <a class="nav-link" href="#two-rounds">2-Round Format</a>
+        <a class="nav-link" href="#screenshots">Inside the Studio</a>
+        <a class="nav-link" href="#ecosystem">Free AI Engines</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="https://github.com/DhananjaySarathe/openround" target="_blank" rel="noopener noreferrer">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56v-2.02c-3.2.7-3.88-1.39-3.88-1.39-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+          <span>GitHub Repo</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO: Visual OS Command Switcher + Daylight Studio Showcase -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-title">Practice live voice &amp; AI-assisted coding interviews right on your laptop.</h1>
+          <p class="hero-lead">
+            Built for everyone — even if you have never used GitHub. Copy-paste <strong>one command</strong> below to open a LeetCode-style workspace with a live spoken AI interviewer at <strong>$0 API cost</strong>.
+          </p>
+
+          <ul class="feature-badges" aria-label="Core capabilities">
+            <li class="feature-badge">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+              Hands-Free Voice Call
+            </li>
+            <li class="feature-badge">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"/><rect width="14" height="12" x="2" y="6" rx="2" ry="2"/></svg>
+              Live Webcam Check
+            </li>
+            <li class="feature-badge">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              $0 Paid API Credits
+            </li>
+          </ul>
+
+          <!-- OS-Aware Copy-Paste Launcher -->
+          <div class="launcher-sheet" aria-label="One-command installer">
+            <div class="os-tabs" role="tablist" aria-label="Select your computer system">
+              <button class="os-tab" type="button" role="tab" aria-selected="true" data-os-tab="mac">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.3c.67-.81 1.12-1.94 1-3.05-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1.01 2.94 1.07.08 2.16-.53 2.83-1.34Z"/></svg>
+                <span>macOS</span>
+              </button>
+              <button class="os-tab" type="button" role="tab" aria-selected="false" data-os-tab="win">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 3h9v9H2V3zm11 0h9v9h-9V3zM2 13h9v9H2v-9zm11 0h9v9h-9v-9z"/></svg>
+                <span>Windows</span>
+              </button>
+              <button class="os-tab" type="button" role="tab" aria-selected="false" data-os-tab="linux">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                <span>Linux</span>
+              </button>
+              <button class="os-tab" type="button" role="tab" aria-selected="false" data-os-tab="npx">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                <span>Direct npx</span>
+              </button>
+            </div>
+
+            <div class="launcher-body">
+              <div class="terminal-topbar">
+                <span class="terminal-dots" aria-hidden="true">
+                  <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+                </span>
+                <span id="shell-title">macOS Terminal — Paste &amp; Press Enter</span>
+              </div>
+
+              <div class="command-row">
+                <div class="command-well">
+                  <span class="command-prompt" id="cmd-prompt" aria-hidden="true">$</span>
+                  <code class="command-text" id="cmd-text">curl -fsSL https://dhananjaysarathe.github.io/openround-web/install.sh | bash</code>
+                </div>
+                <button class="btn btn-primary copy-btn" type="button" id="copy-cmd-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span id="copy-cmd-label">Copy Command</span>
+                </button>
+              </div>
+
+              <div class="shortcut-guide" id="cmd-shortcut">
+                <strong>How to open Terminal on Mac:</strong> Press <span class="keycap">⌘ Cmd</span> + <span class="keycap">Space</span>, type <strong>Terminal</strong>, press <span class="keycap">Enter</span>, then paste!
+              </div>
+
+              <div class="terminal-preview" id="terminal-preview" aria-live="polite">
+                <div class="term-line"><span class="term-ok">✓</span><span>Node.js &amp; Git verified on macOS</span></div>
+                <div class="term-line"><span class="term-ok">✓</span><span>Free / Subscription AI CLI ready ($0 API billing)</span></div>
+                <div class="term-line"><span class="term-go">➜</span><span>Opening OpenRound Studio at http://127.0.0.1:4321 ...</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-subactions">
+            <span>Need Node.js or Git first? Grab <a href="https://nodejs.org" target="_blank" rel="noopener noreferrer">Node.js LTS</a> &amp; <a href="https://git-scm.com/downloads" target="_blank" rel="noopener noreferrer">Git</a> in 1 minute.</span>
+            <a href="https://github.com/DhananjaySarathe/openround" target="_blank" rel="noopener noreferrer">View full GitHub repository →</a>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase -->
+        <div class="hero-visual">
+          <div class="visual-showcase-card">
+            <div class="visual-art-wrap">
+              <img src="assets/hero-desk.webp" width="1376" height="768" alt="Sunlit wooden desk with laptop running OpenRound daylight code workspace and live voice waveform ring">
+            </div>
+
+            <div class="live-call-strip">
+              <span class="voice-eq-pill">
+                <span class="mini-eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                <span>Alex • Neural Voice Live</span>
+              </span>
+              <span class="cam-ok-pill">● Clearly Visible on Webcam</span>
+            </div>
+          </div>
+
+          <dl class="quick-facts-dl">
+            <div class="fact-cell">
+              <dt>API Token Cost</dt>
+              <dd>$0 Always</dd>
+            </div>
+            <div class="fact-cell">
+              <dt>Interview Flow</dt>
+              <dd>Code + Q&amp;A</dd>
+            </div>
+            <div class="fact-cell">
+              <dt>Runs Privately</dt>
+              <dd>127.0.0.1</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRAPHICAL 3-STEP BEGINNER GUIDE -->
+    <section class="section reveal" id="quick-start">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Start practicing in 3 visual steps — zero GitHub skills required.</h2>
+          <p class="section-desc">
+            No cloning folders, no API keys, and no complex setup. Even if you don&apos;t have an AI tool installed yet, the launcher sets up a free one automatically.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1 Card with Real Setup Preview -->
+          <article class="step-card">
+            <div class="step-art">
+              <img src="assets/studio-lobby.webp" width="1024" height="640" loading="lazy" alt="OpenRound setup and lobby screen showing local Node.js runner and zero-cost AI engines ready">
+            </div>
+            <div class="step-body">
+              <div class="step-heading-row">
+                <h3>Install Node.js &amp; Git once</h3>
+                <span class="step-pill">Step 1</span>
+              </div>
+              <p>
+                Download the standard one-click installers for <strong>Node.js (v18+)</strong> and <strong>Git</strong> if your laptop doesn&apos;t have them yet, click Next to finish, and open Terminal or PowerShell.
+              </p>
+              <div class="step-actions">
+                <a class="mini-pill-link" href="https://nodejs.org" target="_blank" rel="noopener noreferrer">Node.js LTS ↗</a>
+                <a class="mini-pill-link" href="https://git-scm.com/downloads" target="_blank" rel="noopener noreferrer">Git Installer ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Step 2 Card with Custom Illustration -->
+          <article class="step-card">
+            <div class="step-art">
+              <img src="assets/illus-launch.webp" width="1376" height="768" loading="lazy" alt="Illustration of pasting one command on a laptop and launching the browser code editor">
+            </div>
+            <div class="step-body">
+              <div class="step-heading-row">
+                <h3>Paste the 1-line command</h3>
+                <span class="step-pill">Step 2</span>
+              </div>
+              <p>
+                Copy the command at the top of this page and paste it into Terminal or PowerShell. Have no AI tools yet? The script installs free <strong>OpenCode</strong> automatically!
+              </p>
+              <div class="step-actions">
+                <a class="mini-pill-link" href="#top">Copy Command ↑</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Step 3 Card with Custom Illustration -->
+          <article class="step-card">
+            <div class="step-art">
+              <img src="assets/illus-live-call.webp" width="1376" height="768" loading="lazy" alt="Illustration of code editor conversing live with a neural voice waveform and webcam framing check">
+            </div>
+            <div class="step-body">
+              <div class="step-heading-row">
+                <h3>Code &amp; speak hands-free</h3>
+                <span class="step-pill">Step 3</span>
+              </div>
+              <p>
+                Your browser opens <code>127.0.0.1:4321</code> automatically. Solve Round 1 in the LeetCode-style IDE, then answer 3 spoken questions in Round 2 — auto-sending whenever you pause!
+              </p>
+              <div class="step-actions">
+                <a class="mini-pill-link" href="#two-rounds">See 2-Round Flow ↓</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISUAL 2-ROUND ARCHITECTURE -->
+    <section class="section reveal" id="two-rounds">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Two realistic rounds — just like modern 2026 interviews.</h2>
+          <p class="section-desc">
+            Modern engineering screens let you code with AI in Round 1, then lock your editor in Round 2 to verify you genuinely understand every line, edge case, and failure mode.
+          </p>
+        </div>
+
+        <div class="rounds-grid">
+          <article class="round-card">
+            <div class="round-art">
+              <img src="assets/illus-live-call.webp" width="1376" height="768" loading="lazy" alt="Round 1 visual showing LeetCode-style code workspace alongside live voice and camera presence">
+            </div>
+            <div class="round-content">
+              <div class="round-title-row">
+                <h3>1. The Coding Round</h3>
+                <span class="round-badge-r1">Round 1 of 2</span>
+              </div>
+              <p>
+                Work inside a spacious LeetCode-style daylight editor with syntax highlighting, multi-file tabs, local unit test execution, and a built-in <strong>AI Code Assistant</strong> while your interviewer watches your progress on a live camera &amp; voice call.
+              </p>
+              <ul class="round-points">
+                <li>LeetCode-Style Editor</li>
+                <li>Built-In AI Code Assistant</li>
+                <li>Plain-English Webcam Check</li>
+                <li>One-Click Run Code (⌘↵)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="round-card">
+            <div class="round-art">
+              <img src="assets/illus-qa-score.webp" width="1376" height="768" loading="lazy" alt="Round 2 visual showing locked code sheet leading into 3 spoken questions and a 4-bar scorecard">
+            </div>
+            <div class="round-content">
+              <div class="round-title-row">
+                <h3>2. Live Code Q&amp;A Round</h3>
+                <span class="round-badge-r2">Round 2 of 2</span>
+              </div>
+              <p>
+                Click <strong>Submit Round 1</strong> to lock your code and enter the spoken Question &amp; Answer round. Your interviewer inspects your exact line numbers, asks <strong>3 targeted &ldquo;what-if&rdquo; questions</strong>, runs hidden tests, and generates your scorecard.
+              </p>
+              <ul class="round-points">
+                <li>3 Spoken Line-Level Questions</li>
+                <li>2.4s Hands-Free Auto-Send</li>
+                <li>Hidden Edge-Case Suite</li>
+                <li>4-Part Ownership Scorecard</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE REAL SCREENSHOT GALLERY -->
+    <section class="section reveal" id="screenshots">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Explore the live studio screens before you install.</h2>
+          <p class="section-desc">
+            Tap any screen below (or click Expand Image) to inspect the clean daylight interface up close.
+          </p>
+        </div>
+
+        <div class="tour-layout" id="tour-interactive">
+          <div class="tour-tablist" role="tablist" aria-label="Studio screenshots">
+            <button class="tour-tab" type="button" role="tab" aria-selected="true" data-stage-tab="room">
+              <span class="tour-tab-top">
+                <span class="tour-tab-title">Live Coding &amp; Voice Studio</span>
+                <span class="tour-tab-tag">Round 1</span>
+              </span>
+              <span class="tour-tab-desc">
+                Multi-file code editor, Built-In AI Assistant, 5 selectable neural voices, Mute/Unmute mic, and private webcam framing check.
+              </span>
+              <span class="tour-progress-track" aria-hidden="true"><span class="tour-progress-bar"></span></span>
+            </button>
+
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-stage-tab="lobby">
+              <span class="tour-tab-top">
+                <span class="tour-tab-title">Practice Lobby &amp; Skill Tracks</span>
+                <span class="tour-tab-tag">Setup</span>
+              </span>
+              <span class="tour-tab-desc">
+                Pick Python, TypeScript, Java, C++, Go, Rust, SQL, or C# across Backend, Concurrency, Debugging, or DSA tracks.
+              </span>
+              <span class="tour-progress-track" aria-hidden="true"><span class="tour-progress-bar"></span></span>
+            </button>
+
+            <button class="tour-tab" type="button" role="tab" aria-selected="false" data-stage-tab="scorecard">
+              <span class="tour-tab-top">
+                <span class="tour-tab-title">4-Part Ownership Scorecard</span>
+                <span class="tour-tab-tag">Results</span>
+              </span>
+              <span class="tour-tab-desc">
+                Detailed rubric grading Line-by-Line Defense, Edge-Case Resilience, AI Supervision, Webcam Presence, and next-drill tips.
+              </span>
+              <span class="tour-progress-track" aria-hidden="true"><span class="tour-progress-bar"></span></span>
+            </button>
+          </div>
+
+          <div class="tour-stage-viewer">
+            <div class="browser-chrome">
+              <span class="terminal-dots" aria-hidden="true">
+                <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+              </span>
+              <span class="chrome-address" id="chrome-address">http://127.0.0.1:4321/session/coding-round</span>
+              <button class="zoom-btn" type="button" id="zoom-stage-btn">Expand Image</button>
+            </div>
+
+            <div class="stage-panels">
+              <figure class="stage-panel" data-stage-panel="room">
+                <img src="assets/studio-room.webp" width="1024" height="640" alt="OpenRound 3-pane interview studio showing problem brief, code editor with AI Assistant, and live voice and camera call">
+                <figcaption>
+                  <strong>Round 1 Coding Studio:</strong> Everything stays in a calm, high-contrast daylight theme designed for long practice sessions.
+                </figcaption>
+              </figure>
+
+              <figure class="stage-panel" data-stage-panel="lobby" hidden>
+                <img src="assets/studio-lobby.webp" width="1024" height="640" loading="lazy" alt="OpenRound daylight lobby showing interview modes, programming languages, skill tracks, and local practice history">
+                <figcaption>
+                  <strong>Practice Lobby &amp; History:</strong> Track your average score locally and re-drill your weakest engineering topic in one click.
+                </figcaption>
+              </figure>
+
+              <figure class="stage-panel" data-stage-panel="scorecard" hidden>
+                <img src="assets/studio-scorecard.webp" width="1024" height="640" loading="lazy" alt="OpenRound 4-part AI-Assisted Engineering Rubric Breakdown grading Code Ownership, System Behavior, AI Fluency, and Architecture">
+                <figcaption>
+                  <strong>Code-Ownership Scorecard:</strong> Honest hiring signal backed by visible tests, hidden edge-case tests, and your spoken Q&amp;A defense.
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRAPHICAL $0 AI ECOSYSTEM & OS COMPATIBILITY -->
+    <section class="section reveal" id="ecosystem">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Works with free built-in AI or the subscription you already use.</h2>
+          <p class="section-desc">
+            OpenRound strips pay-per-token API environment keys automatically so you are <strong>never</strong> charged developer API credits. Pick any one option below:
+          </p>
+        </div>
+
+        <div class="ecosystem-grid">
+          <div class="eco-card">
+            <div class="eco-card-top">
+              <h3 class="eco-heading">
+                <svg class="eco-svg is-green" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                <span>OpenCode CLI</span>
+              </h3>
+              <span class="status-tag">$0 Auto-Installed</span>
+            </div>
+            <p>Includes free built-in coding models out of the box. Our copy-paste script installs it automatically if you have no AI CLI yet.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="eco-card-top">
+              <h3 class="eco-heading">
+                <svg class="eco-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 12 2.1 12.5"/></svg>
+                <span>Claude Code CLI</span>
+              </h3>
+              <span class="status-tag">Subscription</span>
+            </div>
+            <p>Already use Claude Pro or Max? OpenRound reuses your existing <code>claude</code> login with zero extra API token charges.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="eco-card-top">
+              <h3 class="eco-heading">
+                <svg class="eco-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                <span>OpenAI Codex CLI</span>
+              </h3>
+              <span class="status-tag">Subscription</span>
+            </div>
+            <p>Connects directly to your existing ChatGPT Plus or Pro subscription via <code>codex</code> without an OpenAI API key.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="eco-card-top">
+              <h3 class="eco-heading">
+                <svg class="eco-svg is-green" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3Z"/></svg>
+                <span>Google Gemini CLI</span>
+              </h3>
+              <span class="status-tag">Free Google Login</span>
+            </div>
+            <p>Sign in with your regular Google account on <code>gemini</code> CLI to generate problems and run full mock interviews for free.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="eco-card-top">
+              <h3 class="eco-heading">
+                <svg class="eco-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                <span>Ollama Local Models</span>
+              </h3>
+              <span class="status-tag">100% Offline</span>
+            </div>
+            <p>Run <code>qwen2.5-coder</code> or <code>llama3.1</code> completely offline on your own Mac or Windows GPU with zero internet traffic.</p>
+          </div>
+
+          <div class="eco-card">
+            <div class="eco-card-top">
+              <h3 class="eco-heading">
+                <svg class="eco-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                <span>VoiceStudio Neural</span>
+              </h3>
+              <span class="status-tag">5 Voices Ready</span>
+            </div>
+            <p>Pairs with local VoiceStudio on port <code>3900</code> for sub-second neural voices (Alex, Sam, Liam, Maya, Elena), or uses built-in OS voice automatically.</p>
+          </div>
+        </div>
+
+        <div class="os-compat-strip">
+          <strong>Runs natively on every major desktop OS (8 GB+ RAM, Node.js 18+):</strong>
+          <div class="os-compat-list">
+            <span class="os-compat-chip">✓ macOS (Apple Silicon &amp; Intel)</span>
+            <span class="os-compat-chip">✓ Windows 10 &amp; Windows 11</span>
+            <span class="os-compat-chip">✓ Ubuntu / Fedora / Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEGINNER FAQ -->
+    <section class="section reveal" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Frequently asked questions.</h2>
+          <p class="section-desc">
+            Everything first-time users ask before running OpenRound.
+          </p>
+        </div>
+
+        <div class="faq-sheet">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-1" data-faq-btn>
+              <span>Will I get charged any money or hidden API credits?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer-wrap is-open" id="faq-1">
+              <div class="faq-answer-inner">
+                <p>
+                  Never. OpenRound never asks for an API key and strips <code>ANTHROPIC_API_KEY</code>, <code>OPENAI_API_KEY</code>, <code>GEMINI_API_KEY</code>, and <code>OPENROUTER_API_KEY</code> before calling any CLI. It runs strictly on free models or the flat-rate subscription login you already have.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-2" data-faq-btn>
+              <span>I don&apos;t know Git or GitHub at all. Can I still run it?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer-wrap" id="faq-2">
+              <div class="faq-answer-inner">
+                <p>
+                  Yes! You do not need a GitHub account or any Git commands. Install Node.js and Git once, copy the single command at the top of this page, paste it into Mac Terminal or Windows PowerShell, and your browser opens the app automatically.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-3" data-faq-btn>
+              <span>How do I open OpenRound the next day when I want to practice again?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer-wrap" id="faq-3">
+              <div class="faq-answer-inner">
+                <p>
+                  Either paste the same command again or run <code>npx --yes github:DhananjaySarathe/openround</code> in Terminal or Command Prompt. All your past practice sessions and scorecards stay saved privately on your laptop.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-4" data-faq-btn>
+              <span>Is my webcam video or microphone audio ever uploaded anywhere?</span>
+              <span class="faq-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-answer-wrap" id="faq-4">
+              <div class="faq-answer-inner">
+                <p>
+                  No. Webcam visibility and lighting checks run locally inside your browser tab (zero video frames are ever saved or sent anywhere), and voice speech-to-text runs locally on your machine.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="bottom-cta">
+          <div>
+            <h2>Ready to launch your first 2-round AI mock interview?</h2>
+            <p>Copy the one-line command for your OS or star the open-source project on GitHub.</p>
+          </div>
+          <div class="bottom-cta-actions">
+            <button class="btn btn-primary" type="button" id="bottom-copy-btn">
+              <span>Copy Launch Command</span>
+            </button>
+            <a class="btn btn-secondary" href="https://github.com/DhananjaySarathe/openround" target="_blank" rel="noopener noreferrer">
+              Open GitHub Repository
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>OpenRound</strong> · Free Local AI Coding &amp; Live Voice Interview Simulator (MIT)</span>
+      <div class="footer-links">
+        <a href="https://github.com/DhananjaySarathe/openround" target="_blank" rel="noopener noreferrer">Main App Repo</a>
+        <a href="https://github.com/DhananjaySarathe/openround-web" target="_blank" rel="noopener noreferrer">Website Repo</a>
+        <a href="https://dhananjaysarathe.github.io/openround-web/install.sh" target="_blank" rel="noopener noreferrer">macOS/Linux Script</a>
+        <a href="https://dhananjaysarathe.github.io/openround-web/install.ps1" target="_blank" rel="noopener noreferrer">Windows Script</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Thumb-Friendly Floating Copy Bar -->
+  <div class="mobile-sticky-bar" aria-label="Quick mobile actions">
+    <button class="btn btn-primary" type="button" id="mobile-copy-btn">
+      <span>Copy Launch Command</span>
+    </button>
+    <a class="btn btn-secondary" href="https://github.com/DhananjaySarathe/openround" target="_blank" rel="noopener noreferrer">
+      GitHub ↗
+    </a>
+  </div>
+
+  <dialog class="lightbox" id="screenshot-lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-bar">
+      <span class="lightbox-title" id="lightbox-title">OpenRound Studio Preview</span>
+      <button class="zoom-btn" type="button" id="lightbox-close">Close (Esc)</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightbox-img" src="assets/studio-room.webp" alt="Expanded OpenRound Studio screenshot">
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
